@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Duality — Design and Tech Solutions</title>
+  <desc id="desc">A circular green and red duality emblem beside the Duality wordmark.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07866F"/>
+      <stop offset="1" stop-color="#005B4D"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4B35"/>
+      <stop offset="1" stop-color="#E5261B"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="180" cy="180" r="142"/></clipPath>
+  </defs>
+
+  <!-- Emblem -->
+  <circle cx="180" cy="180" r="148" fill="none" stroke="#183B35" stroke-opacity=".22" stroke-width="2"/>
+  <g clip-path="url(#disc)">
+    <rect x="35" y="35" width="145" height="290" fill="url(#green)"/>
+    <rect x="180" y="35" width="145" height="290" fill="url(#red)"/>
+    <path d="M180 38 C174 105 184 247 170 322" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+    <circle cx="180" cy="180" r="98" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M38 130 H322 M38 230 H322 M122 38 V322 M238 38 V322" fill="none" stroke="#FFFFFF" stroke-opacity=".52" stroke-width="1.7"/>
+    <circle cx="180" cy="180" r="25" fill="#FFFFFF"/>
+  </g>
+  <circle cx="180" cy="180" r="142" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2"/>
+
+  <!-- Wordmark -->
+  <text x="390" y="192" fill="#101412" font-family="Georgia, 'Times New Roman', serif"
+        font-size="112" letter-spacing="3">DUALITY</text>
+  <path d="M395 220 H1080" stroke="#B7BDBA" stroke-width="1.5"/>
+  <text x="398" y="263" fill="#303936" font-family="Arial, Helvetica, sans-serif"
+        font-size="25" letter-spacing="6">DESIGN AND TECH SOLUTIONS</text>
+  <circle cx="401" cy="305" r="3.5" fill="#07866F"/>
+  <path d="M416 305 H1068" stroke="#D4D9D6" stroke-width="1.5"/>
+</svg>
